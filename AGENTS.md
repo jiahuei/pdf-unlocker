@@ -66,10 +66,10 @@ Read [SPEC.md](SPEC.md) before changing application or deployment code, especial
 ### 3. Task Tracking
 
 - `tasks/` is ignored by Git, so plans, completion records and lessons stay local and out of review. Never commit them; the pull request description carries the same content.
-- Use `tasks/todo.md` for substantial, multi-stage work when persistent tracking is useful.
-- Do not create or modify `tasks/todo.md` for small or routine changes; the completion record below is still required.
-- At the end of every feature, bug fix, or task, before the final handoff, create `tasks/YYYY-MM-DD-<task-name>.md`. Use the completion date and a short, descriptive, lowercase task name with hyphens.
-- Write the completion record using the structure and wording rules in [PR Descriptions](#pr-descriptions).
+- Keep one record per task in `tasks/YYYY-MM-DD-<task-name>.md`. Choose a short, descriptive, lowercase name with hyphens that distinguishes your task from other agents' work.
+- Keep plans, TODOs, and progress in your own task record. Never create or update a shared TODO file.
+- For substantial, multi-stage work, start the record before implementation when persistent tracking is useful. Skip the checklist for small or routine changes.
+- Before the final handoff for every task, create or update its record using the [PR description format](#pr-descriptions). Use the completion date in the filename, renaming the record if needed.
 - Record only durable, project-specific lessons in `tasks/lessons.md`.
 - Do not record one-off user preferences, speculative conclusions, or conversational details.
 - A user correction is evidence to reconsider the approach, not an automatic reason to create a permanent rule.
@@ -119,11 +119,11 @@ Before reporting completion, review the final diff and ask:
 
 ### 7. Task Management
 
-1. **Plan First**: Write checkable items to `tasks/todo.md` when [Task Tracking](#3-task-tracking) calls for persistent tracking.
+1. **Plan First**: When tracking work, write the plan as a checklist in your [task record](#3-task-tracking).
 2. **Communicate Plan**: Share the approach before implementation; proceed without approval when authorized and clear.
 3. **Track Progress**: Mark tracked items complete as you go.
 4. **Explain Changes**: High-level summary at each step
-5. **Document Results**: Create the dated completion record in `tasks/` using the required [PR description format](#pr-descriptions).
+5. **Document Results**: Finalize your task record with the summary and verification results.
 6. **Capture Lessons**: Update `tasks/lessons.md` only for durable, project-specific lessons as described above.
 
 ### 8. Linting Workflow
